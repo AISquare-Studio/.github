@@ -1,0 +1,33 @@
+name: Check profile assets
+
+on:
+  pull_request:
+    paths:
+      - "profile/assets/**"
+      - ".github/scripts/gen_trace.py"
+      - ".github/workflows/check-profile-assets.yml"
+  push:
+    branches: [main]
+    paths:
+      - "profile/assets/**"
+      - ".github/scripts/gen_trace.py"
+      - ".github/workflows/check-profile-assets.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  hero-svgs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+
+      - name: Hero SVGs match gen_trace.py
+        run: |
+          python3 .github/scripts/gen_trace.py "$RUNNER_TEMP"
+          for theme in light dark; do
+            cmp "$RUNNER_TEMP/aisquare-trace-$theme.svg" "profile/assets/aisquare-trace-$theme.svg"
+          done
