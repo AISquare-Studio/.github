@@ -38,6 +38,31 @@ Applications built on large language models inherit new abilities and new risks 
 | **Learning** | Agent learning with a human in the loop. A failure or correction becomes a proposed learning. A person approves it, and every agent with the same job gets it on its next run. | A person approves the new learning for every refund agent. |
 | **Trust** | Agent trust built on evidence. Each run leaves signed evidence, an AI audit trail an auditor can verify offline. Each agent earns a trust and risk score from its own reasoning, learning and results, with drift detection against each step's own map of normal. | The run is signed and the agent's trust and risk score updates. |
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://aisquare.studio/product/reasoning-graph?utm_source=github&utm_medium=org_profile"><img src="/profile/assets/platform-reasoning.webp" width="100%" alt="AISquare reasoning trace: each claim in an agent's reply is checked against its sources and marked backed, unbacked, hallucination or wrong output. Sample data."></a>
+      <br><sub><b>Reasoning.</b> Each claim in a reply checked against its sources.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://aisquare.studio/product/policy-gates?utm_source=github&utm_medium=org_profile"><img src="/profile/assets/platform-enforcement.webp" width="100%" alt="AISquare policy enforcement: rule books run on an agent action, with the reply before and after enforcement and the rules violated, blocked and corrected. Sample data."></a>
+      <br><sub><b>Enforcement.</b> Rules run on an agent action, with the reply before and after.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://aisquare.studio/product/learning-layer?utm_source=github&utm_medium=org_profile"><img src="/profile/assets/platform-learning.webp" width="100%" alt="AISquare learnings: a proposal to raise a refund approval limit, with its evidence, confidence and where it applies, waiting for a person to review. Sample data."></a>
+      <br><sub><b>Learning.</b> A proposed learning with its evidence, waiting for a person.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://aisquare.studio/product/audit?utm_source=github&utm_medium=org_profile"><img src="/profile/assets/platform-trust.webp" width="100%" alt="AISquare trust: an agent's trust level, health by version, a signed run attestation and its AI Bill of Materials. Sample data."></a>
+      <br><sub><b>Trust.</b> Trust level, a signed run attestation and the AI Bill of Materials.</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><sub>Product screens from <a href="https://aisquare.studio/?utm_source=github&utm_medium=org_profile">aisquare.studio</a>, with sample data.</sub></p>
+
 Signed records carry an AI Bill of Materials (AI BOM). For AI compliance and AI risk management, they map to the frameworks auditors ask about, such as the EU AI Act and NIST AI RMF. See [Audit and AI BOM](https://aisquare.studio/product/audit?utm_source=github&utm_medium=org_profile).
 
 AISquare connects to your agents through SDKs, a network proxy and OpenTelemetry. It supports closed model APIs and open models, and does not need access to model weights.
