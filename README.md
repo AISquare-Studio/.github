@@ -1,8 +1,9 @@
-# :office: What?
-TBD
+# AISquare-Studio/.github
 
-# :technologist: How?
-Agile methodology & Top down - Bottom up design
+The public profile of the [AISquare-Studio](https://github.com/AISquare-Studio) organization on GitHub.
 
-# :timer_clock: When?
-TBD
+- `profile/README.md` is the page visitors see at [github.com/AISquare-Studio](https://github.com/AISquare-Studio).
+- `profile/assets/` holds the animated hero: one SVG for the light theme and one for the dark theme.
+- `.github/scripts/gen_trace.py` generates both SVGs. To change their words, edit the script and run `python3 .github/scripts/gen_trace.py profile/assets`.
+
+Pull requests need one approval from a code owner in `.github/CODEOWNERS`.

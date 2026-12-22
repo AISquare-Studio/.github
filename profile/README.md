@@ -1,150 +1,90 @@
-<!-- Hero Banner -->
-<div align="center">
-  <picture>
-    <img src="https://github.com/user-attachments/assets/d28e5ca5-e41b-4634-b2ae-7b5e9d7aa322" width="100%" style="border-radius: 12px;" alt="AISquare — AI governance and trust infrastructure" />
-  </picture>
-</div>
-
-<br/>
-
-<div align="center">
-
-  <!-- Badges -->
-  <a href="https://aisquare.studio"><img src="https://img.shields.io/badge/Website-aisquare.studio-0d9488?style=for-the-badge&logo=globe&logoColor=white" alt="Website" /></a>
-  <a href="https://docs.aisquare.studio"><img src="https://img.shields.io/badge/Docs-docs.aisquare.studio-2563eb?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Docs" /></a>
-  <a href="https://github.com/AISquare-Studio"><img src="https://img.shields.io/badge/Open_Source-Apache_2.0-f0883e?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="Open Source" /></a>
-  <a href="https://feedback.aisquare.studio"><img src="https://img.shields.io/badge/Feedback-Share_Ideas-7c3aed?style=for-the-badge&logo=git-extensions&logoColor=white" alt="Feedback" /></a>
-
-</div>
-
-<br/>
-
-## 🔷 About Us
-
-**AISquare Studio** builds the **governance layer for AI agents**. We create open-source tools that record _why_ AI decisions are made, enforce policies on what agents can do, and give humans structured workflows to review, approve, or intervene — without replacing your existing agent framework.
-
-> Think of us as the system of record for AI decisions, the same way financial systems track transactions.  
-> Except the transactions are *"the AI decided to email your CEO at 3 AM."*
-
-<br/>
-
-<div align="center">
-  <picture>
-    <img src="https://github.com/user-attachments/assets/9b4391b0-3901-49f6-a80b-8006df0ec9a3" width="100%" style="border-radius: 12px;" alt="AISquare Studio product overview — governance, audit, and trust for AI agents" />
-  </picture>
-</div>
-
-<br/>
-
-
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🛡️ Governance & Audit</h3>
-      <p align="center">Full decision audit trails for AI agents — every action logged, every policy enforced, every override documented.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🧪 Automated QA</h3>
-      <p align="center">Turn plain-English test descriptions into real Playwright tests — powered by AI, triggered from your PRs.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">⚙️ Agent Orchestration</h3>
-      <p align="center">One terminal over your coding agents — a manager agent plans and runs coders, testers and reviewers, with memory that persists across sessions.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🔌 Connectors</h3>
-      <p align="center">Anything-to-anything connector framework — one Source or Sink per service instead of N² bespoke integrations.</p>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-
-
-## 📦 Our Repositories
-
-<p align="center">Click on a card to explore the project. ⭐ Star your favorites to show support!</p>
-
-<!-- Row 1: Flagship repos -->
-<div align="center">
-  <a href="https://github.com/AISquare-Studio/AISquare-Studio-QA">
-    <img src="pin-aisquare-studio-qa.svg" alt="AISquare-Studio-QA" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/AISquare-Studio/awesome-aisquare">
-    <img src="pin-awesome-aisquare.svg" alt="awesome-aisquare" />
-  </a>
-</div>
-
-<br/>
-
-<!-- Row 2: More repos -->
-<div align="center">
-  <a href="https://github.com/AISquare-Studio/aisquare-cli">
-    <img src="pin-aisquare-cli.svg" alt="aisquare-cli" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/AISquare-Studio/pipe">
-    <img src="pin-pipe.svg" alt="pipe" />
-  </a>
-</div>
-
-<br/>
-
-<!-- Row 3 -->
-<div align="center">
-  <a href="https://github.com/AISquare-Studio/Opengrowth-Website">
-    <img src="pin-opengrowth-website.svg" alt="Opengrowth-Website" />
-  </a>
-</div>
-
-<br/>
-
-
-
-
-We welcome contributions across the entire ecosystem! Look for issues tagged **"good first issue"** across any of our repos — it's the perfect entry point.
-
-<br/>
-
----
-
-## 📬 Community & Support
-
-| Channel | Link |
-|:--------|:-----|
-| 📖 **Documentation** | [docs.aisquare.studio](https://docs.aisquare.studio) |
-| 🔌 **API Reference** | [docs.aisquare.studio/docs/api-reference](https://docs.aisquare.studio/docs/api-reference/overview) |
-| 🌐 **Website** | [aisquare.studio](https://aisquare.studio) |
-| 💡 **Feedback** | [feedback.aisquare.studio](https://feedback.aisquare.studio) |
-| 🔒 **Security** | [Responsible Disclosure](https://github.com/AISquare-Studio/awesome-aisquare/blob/main/SECURITY.md) |
-| ✉️ **Email** | [bots@aisquare.com](mailto:bots@aisquare.com) |
-
-<br/>
-
----
-
-<!-- Open Source Ecosystem Map Banner -->
-<div align="center">
-  <a href="https://github.com/AISquare-Studio/awesome-aisquare">
+<p align="center">
+  <a href="https://aisquare.studio/?utm_source=github&utm_medium=org_profile&utm_content=trace_hero">
     <picture>
-      <img src="https://github.com/user-attachments/assets/872072a9-7ecd-4bd8-8557-6131d0027cd3" width="100%" style="border-radius: 12px;" alt="Explore Our Open Source Ecosystem Map — awesome-aisquare" />
+      <source media="(prefers-color-scheme: dark)" srcset="/profile/assets/aisquare-trace-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="/profile/assets/aisquare-trace-light.svg">
+      <img src="/profile/assets/aisquare-trace-light.svg" width="100%" alt="One illustrative agent decision, step by step. Reasoning: a refund agent draws on the refund policy, the order record and a past decision, and its RML record shows one claim backed and one that contradicts the policy. Enforcement: a rule corrects its refund call to ask a person first. Learning: a person approves the new learning for every refund agent. Trust: the run leaves signed evidence that verifies offline, and the agent's trust and risk score updates.">
     </picture>
   </a>
-</div>
+</p>
 
-<br/>
+<h3 align="center">AISquare is the real-time reasoning and learning platform for AI that never stands still.</h3>
 
-<div align="center">
+<p align="center">
+  Agents that explain every step and learn from every correction. Trust is the outcome.
+</p>
 
-  <sub>Built with ❤️ by the <b>AISquare Studio</b> team — because your AI agents deserve accountability.</sub>
+<p align="center">
+  <a href="https://aisquare.studio/?utm_source=github&utm_medium=org_profile">Website</a> ·
+  <a href="https://docs.aisquare.studio/?utm_source=github&utm_medium=org_profile">Docs</a> ·
+  <a href="https://trust.aisquare.studio/?utm_source=github&utm_medium=org_profile">Trust center</a> ·
+  <a href="https://aisquare.studio/blogs?utm_source=github&utm_medium=org_profile">Blog</a> ·
+  <a href="https://discord.com/invite/8tJ3aCDYur">Discord</a> ·
+  <a href="https://x.com/aisquarestudio">X</a> ·
+  <a href="https://www.linkedin.com/company/aisquarestudios">LinkedIn</a> ·
+  <a href="https://www.youtube.com/@aisquare-studios">YouTube</a>
+</p>
 
-  <br/><br/>
+---
 
-  <a href="https://github.com/AISquare-Studio"><img src="https://img.shields.io/badge/AISquare_Studio-Follow_Us-0d1117?style=flat-square&logo=github&logoColor=white" alt="Follow Us" /></a>
+## What we build
 
-</div>
+Applications built on large language models inherit new abilities and new risks with every model release. Safety and trust cannot stay fixed while the models move. AISquare gives agentic AI a framework of reasoning and learning that keeps pace in real time.
+
+| | What AISquare does | In the animation |
+|---|---|---|
+| **Reasoning** | Explainable AI agent reasoning. Context engineering combines your rules and records with the agent's own traces and code. Reasoning Markup Language (RML) records what the agent claimed, assumed and relied on. Fixed code, not the agent's own account, marks each claim backed, no source, contradicts or not checked, so hallucination detection rests on evidence. | Policy, the order and a past decision ground the agent. One claim is backed, one contradicts the policy. |
+| **Agentic alignment and policy enforcement** | Runtime policy enforcement and AI agent guardrails. Each guarded reply or tool call is checked before it takes effect: allow, block, correct or warn. | A rule corrects the refund call to ask a person first. |
+| **Learning** | Agent learning with a human in the loop. A failure or correction becomes a proposed learning. A person approves it, and every agent with the same job gets it on its next run. | A person approves the new learning for every refund agent. |
+| **Trust** | Agent trust built on evidence. Each run leaves signed evidence, an AI audit trail an auditor can verify offline. Each agent earns a trust and risk score from its own reasoning, learning and results, with drift detection against each step's own map of normal. | The run is signed and the agent's trust and risk score updates. |
+
+Signed records carry an AI Bill of Materials (AI BOM). For AI compliance and AI risk management, they map to the frameworks auditors ask about, such as the EU AI Act and NIST AI RMF. See [Audit and AI BOM](https://aisquare.studio/product/audit?utm_source=github&utm_medium=org_profile).
+
+AISquare connects to your agents through SDKs, a network proxy and OpenTelemetry. It supports closed model APIs and open models, and does not need access to model weights.
+
+```sh
+pip install "aisquare[explainability]"
+```
+
+Then follow the [quickstart](https://docs.aisquare.studio/docs/getting-started/quickstart?utm_source=github&utm_medium=org_profile).
+
+## AISquare Research Lab
+
+Each part of the platform comes out of the lab and continues in research. These are research directions, not shipped features:
+
+- **In research: the uRML hub.** One RML record becomes shared reasoning. Each deployment will connect to a universal RML (uRML) hub as a spoke, and a person approves what it adopts.
+- **In research: predictive enforcement from the hub.** The hub will help the gate prepare more verdicts before the step arrives. An early verdict will still need an exact byte match.
+- **In research: more learning signals.** Signals from inside the model and from other spokes will join the learning engine, with new forms of learning. A person still approves each one.
+- **In research: one score, one map.** One trust and risk score and one map for each agent, aligned to the ratings of the [Trust and Safety Institute](https://aisquare.studio/tsi?utm_source=github&utm_medium=org_profile).
+
+Lab results, each true only for its stated setup:
+
+| Result | Setup |
+|---|---|
+| **20 ms** median with predictive enforcement | Our voice lab, 53 active rules on one shared machine; early verdicts required an exact byte match |
+| **49 ms** median added latency, **115 ms** at p90 | The same voice lab, 53 active rules |
+| **4 of 4** scripted swarms detected within a minute | Whole-trace analysis in the test bed, after the run |
+| **204 of 204** sessions with no access leak between workspaces | Two independent test methods, on the tested isolation paths |
+| **54%** fewer tokens with a uRML briefing, best case, in research | One model and 560 runs in a constructed support organisation |
+
+Read our paper: [The Future of the Organization with Collective Intelligence](https://aisquare.studio/research/collective-intelligence?utm_source=github&utm_medium=org_profile).
+
+## Open source
+
+| Project | What it does | Get started |
+|---|---|---|
+| [**rlx**](https://github.com/AISquare-Studio/rlx) | Our manager for Claude Code and Codex coding agents. Give it one goal: it runs coders, testers and reviewers, and merges only after a person approves and every CI check is green. MIT, `aisquare-cli` on PyPI, [gorlx.ai](https://gorlx.ai). | `curl -fsSL https://aisquare.studio/rlx/install.sh \| sh` |
+| [**AutoQA**](https://github.com/AISquare-Studio/AISquare-Studio-QA) | A GitHub Action that turns plain-English test steps in a pull request into Playwright tests. | [Quick start](https://github.com/AISquare-Studio/AISquare-Studio-QA#quick-start) |
+| [**pipe**](https://github.com/AISquare-Studio/pipe) | An anything-to-anything connector framework. Each service implements one Source or Sink instead of N² bespoke integrations. | `pip install aisquare-pipe` |
+| [**Evals++**](https://github.com/AISquare-Studio/evals-plus-plus) | Preview. A Claude Code plug-in that finds the everyday inputs your agent gets wrong and keeps the ones you confirm as eval cases. | [Install](https://github.com/AISquare-Studio/evals-plus-plus#install) |
+
+## Get involved
+
+- **Questions and ideas:** our [Discord](https://discord.com/invite/8tJ3aCDYur), or Discussions where a project has them.
+- **Bugs and pull requests:** in each project's repository.
+- **Security:** report a vulnerability as the project's SECURITY policy describes. See our [trust center](https://trust.aisquare.studio/?utm_source=github&utm_medium=org_profile).
+- **Team and careers:** researchers and engineers who turn research into working systems. [Meet the team](https://aisquare.studio/about?utm_source=github&utm_medium=org_profile).
+
+<p align="center">
+  <sub>AISquare Studios Inc. · Palo Alto, California · <a href="mailto:bots@aisquare.studio">bots@aisquare.studio</a></sub>
+</p>
