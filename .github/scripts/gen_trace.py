@@ -119,7 +119,7 @@ def build(theme):
     a(f'<rect width="{W}" height="{H}" rx="14" fill="url(#g2)"/><rect width="{W}" height="{H}" rx="14" fill="url(#g1)"/>')
     if theme == "light":
         a(f'<rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="13.5" fill="none" stroke="{c["panelb"]}"/>')
-    a(text(32, 38, "WATCH ONE AGENT DECISION, STEP BY STEP", 11.5, c["cyan"], MONO, 700, ls="2"))
+    a(text(32, 38, "YOUR AGENTS' PATH TO TRUST", 11.5, c["cyan"], MONO, 700, ls="2"))
     a(text(928, 38, "aisquare.studio", 12, c["sub"], MONO, 500, anchor="end", ls=".5"))
     a(f'<text x="32" y="76" font-family="{SERIF}" font-size="27" fill="{c["ink"]}" letter-spacing="-.3">'
       f'Agents that explain every step {tspan("and learn from every correction.", "cyan")}</text>')
